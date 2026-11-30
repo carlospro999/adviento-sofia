@@ -1,0 +1,360 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//adviento-sofia//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Adviento
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:adviento-sofia-1@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261201T090000
+DTEND;TZID=Europe/Madrid:20261201T091500
+SUMMARY:🎁 Tu puerta 1 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 1 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-2@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261202T090000
+DTEND;TZID=Europe/Madrid:20261202T091500
+SUMMARY:🎁 Tu puerta 2 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 2 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-3@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261203T090000
+DTEND;TZID=Europe/Madrid:20261203T091500
+SUMMARY:🎁 Tu puerta 3 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 3 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-4@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261204T090000
+DTEND;TZID=Europe/Madrid:20261204T091500
+SUMMARY:🎁 Tu puerta 4 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 4 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-5@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261205T090000
+DTEND;TZID=Europe/Madrid:20261205T091500
+SUMMARY:🎁 Tu puerta 5 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 5 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-6@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261206T090000
+DTEND;TZID=Europe/Madrid:20261206T091500
+SUMMARY:🎁 Tu puerta 6 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 6 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-7@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261207T090000
+DTEND;TZID=Europe/Madrid:20261207T091500
+SUMMARY:🎁 Tu puerta 7 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 7 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-8@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261208T090000
+DTEND;TZID=Europe/Madrid:20261208T091500
+SUMMARY:🎁 Tu puerta 8 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 8 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-9@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261209T090000
+DTEND;TZID=Europe/Madrid:20261209T091500
+SUMMARY:🎁 Tu puerta 9 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 9 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-10@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261210T090000
+DTEND;TZID=Europe/Madrid:20261210T091500
+SUMMARY:🎁 Tu puerta 10 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 10 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-11@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261211T090000
+DTEND;TZID=Europe/Madrid:20261211T091500
+SUMMARY:🎁 Tu puerta 11 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 11 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-12@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261212T090000
+DTEND;TZID=Europe/Madrid:20261212T091500
+SUMMARY:🎁 Tu puerta 12 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 12 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-13@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261213T090000
+DTEND;TZID=Europe/Madrid:20261213T091500
+SUMMARY:🎁 Tu puerta 13 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 13 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-14@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261214T090000
+DTEND;TZID=Europe/Madrid:20261214T091500
+SUMMARY:🎁 Tu puerta 14 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 14 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-15@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261215T090000
+DTEND;TZID=Europe/Madrid:20261215T091500
+SUMMARY:🎁 Tu puerta 15 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 15 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-16@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261216T090000
+DTEND;TZID=Europe/Madrid:20261216T091500
+SUMMARY:🎁 Tu puerta 16 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 16 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-17@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261217T090000
+DTEND;TZID=Europe/Madrid:20261217T091500
+SUMMARY:🎁 Tu puerta 17 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 17 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-18@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261218T090000
+DTEND;TZID=Europe/Madrid:20261218T091500
+SUMMARY:🎁 Tu puerta 18 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 18 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-19@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261219T090000
+DTEND;TZID=Europe/Madrid:20261219T091500
+SUMMARY:🎁 Tu puerta 19 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 19 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-20@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261220T090000
+DTEND;TZID=Europe/Madrid:20261220T091500
+SUMMARY:🎁 Tu puerta 20 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 20 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-21@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261221T090000
+DTEND;TZID=Europe/Madrid:20261221T091500
+SUMMARY:🎁 Tu puerta 21 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 21 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-22@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261222T090000
+DTEND;TZID=Europe/Madrid:20261222T091500
+SUMMARY:🎁 Tu puerta 22 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 22 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-23@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261223T090000
+DTEND;TZID=Europe/Madrid:20261223T091500
+SUMMARY:🎁 Tu puerta 23 te espera
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Tu puerta 23 te espera
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento-sofia-24@carlospro999.github.io
+DTSTAMP:20261130T120000Z
+DTSTART;TZID=Europe/Madrid:20261224T090000
+DTEND;TZID=Europe/Madrid:20261224T091500
+SUMMARY:🎄 ¡Hoy se abre el gran regalo!
+DESCRIPTION:Abre tu calendario de Adviento: https://carlospro999.github.io/adviento-sofia/
+URL:https://carlospro999.github.io/adviento-sofia/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 ¡Hoy se abre el gran regalo!
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
